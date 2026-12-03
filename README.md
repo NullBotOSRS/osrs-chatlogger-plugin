@@ -1,3 +1,21 @@
+# ⚠️ This plugin is discontinued
+
+**OSRS Chatlogger has been permanently shut down as of December 2026.**
+
+I no longer have the time to maintain the plugin or the website, so I've made the call to retire the project rather than let it slowly break. Here's what that means for you:
+
+- **osrschatlogger.com is offline.** The plugin has nothing to send messages to, so it will no longer sync your chat.
+- **The plugin is being removed from the RuneLite Plugin Hub.** If you still have it installed, you can safely uninstall it: open RuneLite → wrench icon → Plugin Hub → OSRS Chatlogger → Remove.
+- **Your existing API keys no longer work**, and no new chat data is being collected.
+- **This repository is archived** (read-only). The code stays here, and you're welcome to download or fork it if you want to build something of your own. It's released under the BSD 2-Clause License.
+
+To everyone who installed the plugin, uploaded logs, posted on the forums, or reported bugs: thank you. Building this for the OSRS community was a lot of fun, and I really appreciate every one of you who used it.
+
+— **NullBot**
+
+---
+
+
 # OSRS Chatlogger - RuneLite Plugin
 
 [![RuneLite Plugin Hub](https://img.shields.io/badge/RuneLite-Plugin%20Hub-orange)](https://runelite.net/plugin-hub)
